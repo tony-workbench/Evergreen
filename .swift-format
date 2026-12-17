@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lineLength": 160,
+  "indentation": { "spaces": 4 },
+  "respectsExistingLineBreaks": true,
+  "lineBreakBeforeEachArgument": false,
+  "rules": {
+    "AlwaysUseLowerCamelCase": false,
+    "OneCasePerLine": false,
+    "ReplaceForEachWithForLoop": false
+  }
+}

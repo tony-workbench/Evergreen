@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 505" role="img" aria-labelledby="title desc">
+  <title id="title">One request, and what can go wrong</title>
+  <desc id="desc">You ask or the day begins. Without a key, Today offers to connect one and the rest works on. With a key the AI is asked with a time limit. A refused key is said at once. A time-out, no network or a busy service gets three tries and then the rules answer. Code checks the answer; what fails goes back with the reasons once or twice, then the rules answer. A late answer that is no longer wanted is dropped. Otherwise it is shown. After your yes the calendar is read again: if it changed there is a new preview, if not one event is written, with Undo. If the calendar refuses, a line says so and the next sync tries again. After a restart the plan, the log and a half-done workout come back, and a preview without a yes is gone.</desc>
+  <style>
+    .bg{fill:#ffffff}.box{fill:#f3f6f4;stroke:#5f7468;stroke-width:1.5}.key{fill:#e2efe6;stroke:#2f7a4f;stroke-width:2}.bad{fill:#fdf1ec;stroke:#b4532f;stroke-width:1.5}
+    .t{fill:#1b2a22;font-size:15px;font-weight:600}.s{fill:#44564c;font-size:12.5px}.l{stroke:#5f7468;stroke-width:1.7;fill:none}.d{stroke-dasharray:5 4}.h{fill:#5f7468}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+    @media (prefers-color-scheme:dark){.bg{fill:#10171d}.box{fill:#1b252c;stroke:#8ba697}.key{fill:#17382a;stroke:#6cc492}.bad{fill:#3a231b;stroke:#e59372}.t{fill:#eef4f0}.s{fill:#b9c8bf}.l{stroke:#8ba697}.h{fill:#8ba697}}
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="h" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect class="bg" width="1100" height="505" rx="14"/>
+  <rect class="box" x="20" y="30" width="150" height="58" rx="10"/>
+  <text class="t" x="95.0" y="55.5">You ask, or</text>
+  <text class="s" x="95.0" y="73.5">the day begins</text>
+  <rect class="key" x="215" y="30" width="150" height="58" rx="10"/>
+  <text class="t" x="290.0" y="64">A key?</text>
+  <rect class="box" x="410" y="30" width="170" height="58" rx="10"/>
+  <text class="t" x="495.0" y="55.5">Ask the AI</text>
+  <text class="s" x="495.0" y="73.5">with a time limit</text>
+  <rect class="key" x="625" y="30" width="150" height="58" rx="10"/>
+  <text class="t" x="700.0" y="55.5">Code checks</text>
+  <text class="s" x="700.0" y="73.5">the answer</text>
+  <rect class="key" x="820" y="30" width="150" height="58" rx="10"/>
+  <text class="t" x="895.0" y="64">Still wanted?</text>
+  <rect class="box" x="820" y="170" width="150" height="58" rx="10"/>
+  <text class="t" x="895.0" y="195.5">Show it</text>
+  <text class="s" x="895.0" y="213.5">a week or preview</text>
+  <rect class="box" x="820" y="310" width="150" height="58" rx="10"/>
+  <text class="t" x="895.0" y="344">Your yes</text>
+  <rect class="key" x="625" y="310" width="150" height="58" rx="10"/>
+  <text class="t" x="700.0" y="335.5">Read the</text>
+  <text class="s" x="700.0" y="353.5">calendar again</text>
+  <rect class="box" x="410" y="310" width="170" height="58" rx="10"/>
+  <text class="t" x="495.0" y="344">Write one event</text>
+  <rect class="box" x="215" y="310" width="150" height="58" rx="10"/>
+  <text class="t" x="290.0" y="335.5">Done</text>
+  <text class="s" x="290.0" y="353.5">with Undo</text>
+  <path class="l" d="M170 59H213" marker-end="url(#a)"/>
+  <path class="l" d="M365 59H408" marker-end="url(#a)"/>
+  <text class="s" x="387" y="51">yes</text>
+  <path class="l" d="M580 59H623" marker-end="url(#a)"/>
+  <path class="l" d="M775 59H818" marker-end="url(#a)"/>
+  <text class="s" x="797" y="51">passes</text>
+  <path class="l" d="M895 88V168" marker-end="url(#a)"/>
+  <text class="s" x="912" y="132">yes</text>
+  <path class="l" d="M895 228V308" marker-end="url(#a)"/>
+  <path class="l" d="M820 339H777" marker-end="url(#a)"/>
+  <path class="l" d="M625 339H582" marker-end="url(#a)"/>
+  <text class="s" x="604" y="331">same</text>
+  <path class="l" d="M410 339H367" marker-end="url(#a)"/>
+  <text class="s" x="388" y="331">written</text>
+  <rect class="bad" x="215" y="165" width="150" height="64" rx="10"/>
+  <text class="t" x="290.0" y="193.5">Connect a key</text>
+  <text class="s" x="290.0" y="211.5">the rest works on</text>
+  <path class="l" d="M290 88V163" marker-end="url(#a)"/>
+  <text class="s" x="305" y="128">no</text>
+  <rect class="bad" x="410" y="165" width="170" height="64" rx="10"/>
+  <text class="t" x="495.0" y="193.5">No answer</text>
+  <text class="s" x="495.0" y="211.5">3 tries, then the rules</text>
+  <path class="l" d="M470 88V163" marker-end="url(#a)"/>
+  <text class="s" x="424" y="118">time-out,</text>
+  <text class="s" x="424" y="134">offline, busy</text>
+  <text class="s" x="542" y="118">key refused:</text>
+  <text class="s" x="542" y="134">said at once</text>
+  <rect class="bad" x="625" y="165" width="150" height="64" rx="10"/>
+  <text class="t" x="700.0" y="185">Send back why</text>
+  <text class="s" x="700.0" y="203">1 or 2 times, then</text>
+  <text class="s" x="700.0" y="220">the rules</text>
+  <path class="l" d="M700 88V163" marker-end="url(#a)"/>
+  <text class="s" x="718" y="128">fails</text>
+  <path class="l" d="M580 211C600 246 780 246 818 212" marker-end="url(#a)"/>
+  <text class="s" x="690" y="258">the rules’ answer</text>
+  <path class="l d" d="M650 165C630 130 600 110 582 78" marker-end="url(#a)"/>
+  <path class="l" d="M970 45H1012V110" marker-end="url(#a)"/>
+  <text class="s" x="1010" y="30">no: late</text>
+  <rect class="bad" x="985" y="112" width="95" height="50" rx="10"/>
+  <text class="t" x="1032.5" y="142">Dropped</text>
+  <path class="l" d="M725 310C740 275 790 262 830 230" marker-end="url(#a)"/>
+  <text class="s" x="655" y="292">changed: new preview</text>
+  <rect class="bad" x="410" y="420" width="170" height="64" rx="10"/>
+  <text class="t" x="495.0" y="440">Calendar refuses</text>
+  <text class="s" x="495.0" y="458">a line says so;</text>
+  <text class="s" x="495.0" y="475">next sync tries again</text>
+  <path class="l" d="M495 368V418" marker-end="url(#a)"/>
+  <rect class="box" x="625" y="420" width="455" height="64" rx="10"/>
+  <text class="t" x="852.5" y="448.5">Restart: the plan, log and half-done workout come back.</text>
+  <text class="s" x="852.5" y="466.5">A preview without a yes is gone. A locked phone makes it wait.</text>
+</svg>

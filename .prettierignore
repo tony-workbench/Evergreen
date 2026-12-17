@@ -1,0 +1,5 @@
+# Built or generated files, and everything that is not a JavaScript module
+**/dist/**
+**/node_modules/**
+contract/src/schemas.mjs
+app/Evergreen/

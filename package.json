@@ -1,0 +1,21 @@
+{
+  "name": "evergreen-checks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The lint, format and type checks for the engines and the contract. The app needs none of this.",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.mjs\"",
+    "format:check": "prettier --check \"**/*.mjs\"",
+    "types": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "prettier": "3.9.8",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evergreen"
+          }
+        }
+      }
+    },
+    "NSCalendarsFullAccessUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I put your workouts on an Evergreen calendar and ask to move them when a meeting lands on top. What you change on that calendar goes into your plan. I read your events on this phone to find busy times and days out. With a home set, an event’s typed place goes to Apple’s geocoder to check whether it’s home. Event titles never leave your phone."
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I read your workouts, heart rate, sleep and resting heart rate to learn your routine. The readings stay on this phone; only a short table of facts goes to the AI you connect, with your key."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you finish a home workout here, I save it to Apple Health as a strength workout: its start and end, nothing else."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I check the forecast where you are with Open-Meteo, rounded to about a kilometre, and look up gyms nearby with Apple Maps when rain is due on an outdoor workout. I also use it to set home and to tell when you’re far from it; home stays on this phone."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

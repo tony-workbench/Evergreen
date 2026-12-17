@@ -1,0 +1,7 @@
+target-version = "py312"
+line-length = 140
+
+[lint]
+select = ["B", "E", "F", "I", "UP", "SIM", "PTH", "ANN", "T10"]
+# Any is what a parsed answer from a service is.
+ignore = ["ANN401"]

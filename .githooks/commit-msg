@@ -1,0 +1,13 @@
+#!/bin/sh
+# Checks the first line of a commit message, and that a fix commits exactly what ./verify.sh passed on.
+# Turn it on once per clone: git config core.hooksPath .githooks
+subject=$(sed -n '/^#/!{p;q;}' "$1")
+case "$subject" in Merge\ *|Revert\ *|fixup!*|squash!*) exit 0 ;; esac
+if ! printf '%s' "$subject" | grep -q -E '^(feat|fix|refactor|docs|test|chore)(\([a-z0-9-]+\))?: [^ ]'; then
+  echo "Start the message with type(scope): what it does. Types: feat, fix, refactor, docs, test, chore." >&2; exit 1
+fi
+if [ "${#subject}" -ge 70 ]; then echo "The first line has ${#subject} characters; keep it under 70." >&2; exit 1; fi
+case "$subject" in fix*)
+  grep -q '^Bug-Case: .' "$1" || { echo "A fix ends with a line 'Bug-Case: <where the bug is written down>'." >&2; exit 1; }
+  "$(git rev-parse --show-toplevel)/scripts/verified-files.sh" check >&2 || exit 1 ;;
+esac

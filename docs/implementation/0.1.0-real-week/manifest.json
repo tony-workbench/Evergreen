@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "build": 2,
+  "topic": "real-week",
+  "written": "2026-12-21",
+  "status": "built; not yet accepted on a real iPhone",
+  "requirements": "../../PRD.md",
+  "plan": "../../tech-plans/0.1.0-real-week.md",
+  "acceptance": "../../ACCEPTANCE.md",
+  "design": "../../design/DESIGN.md",
+  "contract": "evergreen/v1",
+  "prompts": "2026-12-21.1",
+  "storeSchema": 1,
+  "minimumIOS": "18.0",
+  "files": [
+    "IMPLEMENTATION.md",
+    "conflicts.md",
+    "design-parity.md",
+    "flows/add-a-workout.md",
+    "flows/ask-in-a-sentence.md",
+    "flows/change-by-itself.md",
+    "flows/forget.md",
+    "flows/workout-day.md"
+  ]
+}

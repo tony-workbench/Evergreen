@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Something doesn't build or run
+    url: https://github.com/tony-workbench/Evergreen/blob/main/LOCAL_DEV.md#when-something-goes-wrong
+    about: The usual causes and what to do about them.
+  - name: What the app sends and keeps
+    url: https://github.com/tony-workbench/Evergreen/blob/main/docs/PRIVACY.md
+    about: Permissions, what stays on the phone, and how to delete it.

@@ -1,0 +1,102 @@
+name: Bug
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe it in words; a screenshot helps but can't stand alone. Leave out keys, email addresses, health data and the names of your calendar events.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - App (screens, plan, reminders)
+        - Calendar (iPhone or Google)
+        - Memory (memory-agent)
+        - Suggestions and workouts at home (recommend-agent)
+        - Finding a time (calendar-planner)
+        - AI service or key
+        - Contract, tests or CI
+        - Demo and films
+        - Docs
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: |
+        Blocker: the app can't be used, saved data is lost or damaged, or a key or private data gets out.
+        High: a main feature is broken and the way around it is awkward.
+        Medium: one part misbehaves; planning, the calendar and workouts still work.
+        Low: wording, looks or a rare edge.
+      options: [Blocker, High, Medium, Low]
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size of the fix, as far as you can tell
+      options: [Small, Large (several parts or saved data), Not sure]
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Where it was seen
+      options:
+        - By me, on this machine or phone
+        - Reported by someone else, not yet seen by me
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: One a line, starting from opening the app. For the original case, say what was planned, typed or on the calendar.
+      placeholder: |
+        1. Open the app
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens instead
+    validations:
+      required: true
+  - type: textarea
+    id: recheck
+    attributes:
+      label: How to see that it is fixed
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and phone
+      description: The version and build are at the foot of Settings. Add the iPhone model or simulator, iOS, and Xcode if you built it.
+      placeholder: 0.1.0 (2), iPhone 17, iOS 27.2
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: As plain text. `scripts/app-log.sh` prints the app's last two minutes (LOCAL_DEV.md).
+      render: text
+  - type: textarea
+    id: files
+    attributes:
+      label: Files or places in the code

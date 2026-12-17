@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Xcode and Swift
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcresult
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# Node
+node_modules/
+coverage/
+.nyc_output/
+*.log
+npm-debug.log*
+
+# Caches, and leftovers from applying a patch by hand
+.cache/
+*.orig
+*.rej
+
+# Secrets and local settings: keys come from the environment or a file outside the repo
+.env
+.env.*
+!.env.example
+*.keys.env
+Local.xcconfig
+
+# One person's own agent notes and logs
+CLAUDE.local.md
+AGENTS.local.md
+.claude/settings.local.json
+.local/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python bytecode and caches of its tools
+__pycache__/
+.ruff_cache/
+*.pyc

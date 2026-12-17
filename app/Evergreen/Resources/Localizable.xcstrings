@@ -1,0 +1,2262 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    " and " : {},
+    "“Latest start” is before “From”. Move one of them so the hours don’t cross." : {},
+    "%@ (done)" : {},
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@ %@s" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ %3$@s"
+          }
+        }
+      }
+    },
+    "%@ %@ at %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ at %3$@"
+          }
+        }
+      }
+    },
+    "%@ %lld times" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$lld times"
+          }
+        }
+      }
+    },
+    "%@ → %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "%@ added" : {},
+    "%@ afternoons" : {},
+    "%@ ahead. This week: %lld planned, %lld done." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ ahead. This week: %2$lld planned, %3$lld done."
+          }
+        }
+      }
+    },
+    "%@ AM" : {},
+    "%@ and %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ and %2$@"
+          }
+        }
+      }
+    },
+    "%@ and one 1-litre bottle" : {},
+    "%@ answered in a way I can’t read. Check the address." : {},
+    "%@ answered in a way I can’t read. Try again, or choose another model." : {},
+    "%@ API key" : {},
+    "%@ at %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@"
+          }
+        }
+      }
+    },
+    "%@ at %@, %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@, %3$lld minutes."
+          }
+        }
+      }
+    },
+    "%@ at %@, about %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@, about %3$lld minutes."
+          }
+        }
+      }
+    },
+    "%@ at %@, done" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@, done"
+          }
+        }
+      }
+    },
+    "%@ at %@, missed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@, missed"
+          }
+        }
+      }
+    },
+    "%@ at %@, on your plan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@, on your plan"
+          }
+        }
+      }
+    },
+    "%@ at %@. Start now, or skip today and pick it up next time." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@. Start now, or skip today and pick it up next time."
+          }
+        }
+      }
+    },
+    "%@ away" : {},
+    "%@ couldn’t use the model “%@”. Choose another one." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ couldn’t use the model “%2$@”. Choose another one."
+          }
+        }
+      }
+    },
+    "%@ didn’t accept that key. Check that you copied all of it." : {},
+    "%@ evenings" : {},
+    "%@ h" : {},
+    "%@ has no model “%@”. Choose another one." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ has no model “%2$@”. Choose another one."
+          }
+        }
+      }
+    },
+    "%@ have %@ km on them. Time for a new pair." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ have %2$@ km on them. Time for a new pair."
+          }
+        }
+      }
+    },
+    "%@ have %@ km on them. Worth checking how the soles look." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ have %2$@ km on them. Worth checking how the soles look."
+          }
+        }
+      }
+    },
+    "%@ is %@ away if you’d rather go indoors." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is %2$@ away if you’d rather go indoors."
+          }
+        }
+      }
+    },
+    "%@ is busy just now. Try again in a moment." : {},
+    "%@ is marked “can’t do yet” and won’t be given again. There’s nothing easier for it: do what you can, or skip it." : {},
+    "%@ km" : {},
+    "%@ litre of water in the backpack" : {},
+    "%@ litres of water in the backpack" : {},
+    "%@ m" : {},
+    "%@ models" : {},
+    "%@ mornings" : {},
+    "%@ once" : {},
+    "%@ or %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ or %2$@"
+          }
+        }
+      }
+    },
+    "%@ PM" : {},
+    "%@ sessions" : {},
+    "%@, %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@ %3$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %lld minutes. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, %3$lld minutes. %4$@"
+          }
+        }
+      }
+    },
+    "%@, %lld min" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld min"
+          }
+        }
+      }
+    },
+    "%@, %lld minutes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld minutes"
+          }
+        }
+      }
+    },
+    "%@, %lld minutes, %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld minutes, %3$@."
+          }
+        }
+      }
+    },
+    "%@, %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld minutes."
+          }
+        }
+      }
+    },
+    "%@, about %lld minutes, at %@. Only the time you pick reminds you." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, about %2$lld minutes, at %3$@. Only the time you pick reminds you."
+          }
+        }
+      }
+    },
+    "%@, about %lld minutes. Start when you’re ready." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, about %2$lld minutes. Start when you’re ready."
+          }
+        }
+      }
+    },
+    "%@, all of them %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, all of them %2$@."
+          }
+        }
+      }
+    },
+    "%@: %lld on your calendar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$lld on your calendar"
+          }
+        }
+      }
+    },
+    "%@: in %@, %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: in %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "%@. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "%@. Read only: when and where your events are, never their titles." : {},
+    "%@. Stop using this day" : {},
+    "%@s" : {},
+    "%lld bpm" : {},
+    "%lld breaks of %lld minutes at %@, to stand in for a walk. Your strength session stays as it is." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld breaks of %2$lld minutes at %3$@, to stand in for a walk. Your strength session stays as it is."
+          }
+        }
+      }
+    },
+    "%lld can’t do yet" : {},
+    "%lld days at home" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day at home"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days at home"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld forgotten days are left out of everything I work out." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld forgotten day is left out of everything I work out."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld forgotten days are left out of everything I work out."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld left out" : {},
+    "%lld left out. Change" : {},
+    "%lld meetings overlap it." : {},
+    "%lld min" : {},
+    "%lld minutes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld minutes, %@." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld minute, %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld minutes, %2$@."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld minutes, as usual." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute, as usual."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes, as usual."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld minutes. You planned it, now go get it!" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute. You planned it, now go get it!"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes. You planned it, now go get it!"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld models." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld model."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld models."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld movements" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld movement"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld movements"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld movements, about %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld movements, about %2$lld minutes."
+          }
+        }
+      }
+    },
+    "%lld seconds" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld second"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld seconds"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld sets of %@" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld set of %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld sets of %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld short breaks of %lld minutes could stand in for a walk. Open Evergreen to add them." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld short breaks of %2$lld minutes could stand in for a walk. Open Evergreen to add them."
+          }
+        }
+      }
+    },
+    "%lld suggestions are below. Add the ones you want." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld suggestion is below. Add it if you like."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld suggestions are below. Add the ones you want."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld to review" : {},
+    "%lld–%lld min" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld min"
+          }
+        }
+      }
+    },
+    "%lld–%lld reps" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld reps"
+          }
+        }
+      }
+    },
+    "%lld–%lld reps each side" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld reps each side"
+          }
+        }
+      }
+    },
+    "%lld–%lld seconds" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld seconds"
+          }
+        }
+      }
+    },
+    "%lld–%lld seconds each side" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld seconds each side"
+          }
+        }
+      }
+    },
+    "%lld." : {},
+    "%lld%% chance of rain around %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld%% chance of rain around %2$@."
+          }
+        }
+      }
+    },
+    "%lld%% chance of rain during your %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld%% chance of rain during your %2$@."
+          }
+        }
+      }
+    },
+    "+15 s" : {},
+    "−15 s" : {},
+    "1 day at home" : {},
+    "1 minute" : {},
+    "1 second" : {},
+    "1 suggestion is below. Add the ones you want." : {},
+    "5 or more" : {},
+    "6 PM" : {},
+    "7 PM" : {},
+    "8 PM" : {},
+    "15 seconds less rest" : {},
+    "15 seconds more rest" : {},
+    "40 minutes" : {},
+    "85% chance of rain" : {},
+    "A bigger week than usual, so this one holds steady." : {},
+    "A few workouts and I’ll learn your routine." : {},
+    "A file with your rules, which fills in these answers once." : {},
+    "A heads-up about your running shoes" : {},
+    "A lighter week than usual, so there is room to build." : {},
+    "A meeting landed on your %@" : {},
+    "A meeting landed on your %@ workout." : {},
+    "A meeting landed on your %@ workout. %@ is your next open time." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "A meeting landed on your %1$@ workout. %2$@ is your next open time."
+          }
+        }
+      }
+    },
+    "A meeting lands on your %@ on %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "A meeting lands on your %1$@ on %2$@."
+          }
+        }
+      }
+    },
+    "A meeting lands on your %@ today." : {},
+    "A meeting lands on your %@ tomorrow." : {},
+    "A meeting overlaps your %@ %@, and no time near it is free. Keep it, or pick another time in the app." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "A meeting overlaps your %1$@ %2$@, and no time near it is free. Keep it, or pick another time in the app."
+          }
+        }
+      }
+    },
+    "A meeting overlaps your %@ %@. Move it to %@, %lld minutes?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "A meeting overlaps your %1$@ %2$@. Move it to %3$@, %4$lld minutes?"
+          }
+        }
+      }
+    },
+    "A meeting overlaps your %@ %@. Move it to %@?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "A meeting overlaps your %1$@ %2$@. Move it to %3$@?"
+          }
+        }
+      }
+    },
+    "A movement in these rules isn’t one the app knows. Import the profile again." : {},
+    "A reason for every suggestion, from your own Apple Health." : {},
+    "A rest day here isn’t a weekday. Pick the days again." : {},
+    "A short walk to start while I learn your routine." : {},
+    "A short, easy session to keep you moving this week." : {},
+    "A step or stairs" : {},
+    "A time here couldn’t be read. Pick it again." : {},
+    "A week much like your usual, so this one keeps the rhythm." : {},
+    "A week planned around your usual days and what’s on your calendar." : {},
+    "About %lld minutes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "About %lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "About %lld minutes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "About %lld minutes at home" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "About %lld minute at home"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "About %lld minutes at home"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "About right" : {},
+    "Add" : {},
+    "Add %lld" : {},
+    "Add a meeting at 6 PM" : {},
+    "Add all %lld" : {},
+    "Add the breaks" : {},
+    "Add to plan" : {},
+    "Added" : {},
+    "Added a %lld-minute %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Added a %1$lld-minute %2$@"
+          }
+        }
+      }
+    },
+    "Added a workout" : {},
+    "Adding…" : {},
+    "Address" : {},
+    "Adds a few short breaks through the afternoon instead" : {},
+    "Adds every suggestion that fits your calendar as it is" : {},
+    "Adds it to your plan and calendar" : {},
+    "Adds it to your plan. Press and hold for Not now and Why" : {},
+    "Adds the breaks to your plan and calendar" : {},
+    "Adds them to your plan and calendar" : {},
+    "After it, you’re busy from %@." : {},
+    "afternoon" : {},
+    "afternoons" : {},
+    "AI service" : {},
+    "All at %@" : {},
+    "All open" : {},
+    "Allow" : {},
+    "Allow %@" : {},
+    "Allowed" : {},
+    "Already done" : {},
+    "Always ask me to pick one time" : {},
+    "Always plan one" : {},
+    "An easy run to break in your new shoes." : {},
+    "An event away from home makes a day out, and so does “I’m going out today”." : {},
+    "An event away from home makes a day out. Your location stays on this phone." : {},
+    "another kind" : {},
+    "Anything to avoid?" : {},
+    "API key" : {},
+    "Apple Health" : {},
+    "Ask Evergreen" : {},
+    "Ask in your own words: “find me 30 minutes to walk tomorrow”." : {},
+    "Ask me when a meeting lands on a workout" : {},
+    "at %@" : {},
+    "At %@" : {},
+    "At a gym nearby" : {},
+    "At each of the day’s times, up to six a day, none from 22:00 to 09:00 or your earlier start. No AI." : {},
+    "At every time" : {},
+    "At home" : {},
+    "Automatic" : {},
+    "Back" : {},
+    "Back to %@ for now. %@ comes again once %@ is easy for you." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Back to %1$@ for now. %2$@ comes again once %3$@ is easy for you."
+          }
+        }
+      }
+    },
+    "Backpack" : {},
+    "Before it, you’re busy until %@." : {},
+    "Between your %@ and %@ meetings" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Between your %1$@ and %2$@ meetings"
+          }
+        }
+      }
+    },
+    "Brings back this day’s workout and its reminders" : {},
+    "Brings back today’s workout and its reminders" : {},
+    "Calendar" : {},
+    "Calendar is off, so your plan stays in the app and I can’t see your meetings." : {},
+    "Can’t do yet" : {},
+    "Cancel" : {},
+    "Cancelled" : {},
+    "Changes nothing" : {},
+    "Check cancelled." : {},
+    "Check connection & save" : {},
+    "Checking…" : {},
+    "Choose" : {},
+    "Choose a model first." : {},
+    "Close" : {},
+    "close to your usual %@" : {},
+    "Confirm" : {},
+    "Connect" : {},
+    "Connect again" : {},
+    "Connect Google Calendar" : {},
+    "Connect Google Calendar again" : {},
+    "Connect your AI" : {},
+    "Connect your AI key first." : {},
+    "Connect your AI key to get your plan" : {},
+    "Connected" : {},
+    "Connected and saved. Evergreen now uses %@ from %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Connected and saved. Evergreen now uses %1$@ from %2$@."
+          }
+        }
+      }
+    },
+    "Connected for this run" : {},
+    "Connecting to Google Calendar" : {},
+    "Connecting…" : {},
+    "Connection failed: %@" : {},
+    "Continue" : {},
+    "Copy your key first" : {},
+    "cycling" : {},
+    "Daily memory update" : {},
+    "dance" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Day to forget" : {},
+    "Days I go out" : {},
+    "Days I’m home all day" : {},
+    "Disconnect" : {},
+    "Disconnect Google Calendar" : {},
+    "Disconnected here. I couldn’t tell Google: you can remove Evergreen in your Google Account, under Security." : {},
+    "do %@" : {},
+    "do a workout" : {},
+    "do yoga" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Done" : {},
+    "Done with this set" : {},
+    "Done." : {},
+    "Done. I forgot %@." : {},
+    "Done. I forgot everything I had worked out about you." : {},
+    "Done. I won’t plan around %@." : {},
+    "Done. I’m using %@ again." : {},
+    "down from your usual %@" : {},
+    "Down in %lld seconds, hold %lld, up in %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Down in %1$lld seconds, hold %2$lld, up in %3$lld."
+          }
+        }
+      }
+    },
+    "Drag up or down to move it" : {},
+    "Dry, and on your calendar" : {},
+    "Each day of the week: at home, out or rest, and what it holds" : {},
+    "Earlier this week" : {},
+    "Elliptical" : {},
+    "elliptical session" : {},
+    "Encrypted on this iPhone, and cleared from your clipboard once it’s saved." : {},
+    "Equipment" : {},
+    "evening" : {},
+    "evenings" : {},
+    "Evergreen talks only to the AI service you choose, with your key." : {},
+    "Everything" : {},
+    "Everything I worked out about your routine and your body is deleted, with your workout records (sets and weights), past plans and shoe record. This can’t be undone. Your workouts in Apple Health stay." : {},
+    "Everything is forgotten and stays off." : {},
+    "Everything this suggestion is based on" : {},
+    "FAL’s list of models comes from openrouter.ai, asked for without your key." : {},
+    "Far from home: %lld km" : {},
+    "Find me 45 minutes to run tonight…" : {},
+    "Finding where you are…" : {},
+    "Finish" : {},
+    "Finish the workout" : {},
+    "Finishing saves a strength workout to Apple Health and takes off today’s other reminders." : {},
+    "five 2-litre bottles" : {},
+    "For example: %@" : {},
+    "For outdoor workouts in the next two days. No AI." : {},
+    "For the forecast, gyms nearby and days out." : {},
+    "Forget" : {},
+    "Forget %@" : {},
+    "Forget %@?" : {},
+    "Forget a day" : {},
+    "Forget everything" : {},
+    "Forget everything I remember?" : {},
+    "Forget everything?" : {},
+    "Forget one day, or everything?" : {},
+    "four 2-litre bottles" : {},
+    "Free" : {},
+    "Free %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Free %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "From" : {},
+    "From Apple Health" : {},
+    "From your calendar" : {},
+    "From your routine, your sleep and your calendar." : {},
+    "From your runs in Apple Health. Once a pair is worn out, the AI searches the web for new ones." : {},
+    "full-body" : {},
+    "full-body, more legs" : {},
+    "full-body, more upper body" : {},
+    "Fully grown. You did it!" : {},
+    "gear" : {},
+    "Get a %@ key" : {},
+    "Get an %@ key" : {},
+    "Getting today’s workout…" : {},
+    "Go indoors" : {},
+    "Go indoors, or keep it?" : {},
+    "Google Calendar" : {},
+    "Google Calendar isn’t switched on for this version of the app. Nothing is wrong with your account." : {},
+    "Google couldn’t check the key just now. Try again in a moment." : {},
+    "Google didn’t accept that key. Check that you copied all of it." : {},
+    "Google didn’t let me see your calendar. Connect again and allow it to keep workouts clear of your events." : {},
+    "Google didn’t let me see your events. Disconnect, then connect again and leave both boxes ticked." : {},
+    "Google didn’t take the sign-in this time. I’ll try again soon." : {},
+    "Google’s answer didn’t make sense to me. Try again." : {},
+    "Got it. I won’t plan around %@." : {},
+    "Got it. I won’t use %@, and planned your week again." : {},
+    "Growing nicely!" : {},
+    "hike" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "hikes" : {},
+    "Hips and the back of the legs" : {},
+    "Home" : {},
+    "Home is set to where you are now." : {},
+    "Home is set. Move it here" : {},
+    "How do you train?" : {},
+    "How it went" : {},
+    "How long is a session?" : {},
+    "How much you do in a normal week" : {},
+    "How sore is it now, 0 to 10?" : {},
+    "How was it?" : {},
+    "How you sleep and recover" : {},
+    "https://… (chat completions)" : {},
+    "I add up your runs from Apple Health since then and tell you when the pair is nearly worn out." : {},
+    "I can do it" : {},
+    "I can’t reach your calendar on this phone just now." : {},
+    "I can’t see new events in your Google Calendar." : {},
+    "I can’t see your calendar right now, so I moved nothing." : {},
+    "I check your calendar and Apple Health first." : {},
+    "I couldn’t plan your week just now. Try again in a moment." : {},
+    "I couldn’t plan your week on this phone just now." : {},
+    "I couldn’t reach %@. Check your connection and try again." : {},
+    "I couldn’t reach Google. Check your connection and try again." : {},
+    "I couldn’t reach your AI just now. Try again in a moment." : {},
+    "I couldn’t read %@’s list. You can type a model’s name above." : {},
+    "I couldn’t read your saved plan, so I started a fresh one. What I remember and your Apple Health data are untouched." : {},
+    "I couldn’t save your last change on this phone. It’s still here, and I’ll try again. Check that your iPhone has free space." : {},
+    "I couldn’t work that out. Try saying it another way." : {},
+    "I did it another way" : {},
+    "I did the first thing you asked. Ask again for the second." : {},
+    "I don’t have your history yet." : {},
+    "I find the nearest free time. Nothing moves until you say yes." : {},
+    "I have %@ days of your workouts so far. Two weeks in, this fills up." : {},
+    "I have %lld days of your workouts so far. Two weeks in, this fills up." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I have %lld day of your workouts so far. Two weeks in, this fills up."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I have %lld days of your workouts so far. Two weeks in, this fills up."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "I have %lld days of your workouts." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I have %lld day of your workouts."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I have %lld days of your workouts."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "I have 1 day of your workouts so far. Two weeks in, this fills up." : {},
+    "I have 1 day of your workouts." : {},
+    "I have new shoes" : {},
+    "I haven’t seen your calendar, so check that you’re free then." : {},
+    "I haven’t trained that day" : {},
+    "I haven’t trained yet" : {},
+    "I left it as it is. What would you like me to do instead?" : {},
+    "I need about two weeks of your workouts to learn your routine. I have %lld days so far." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I need about two weeks of your workouts to learn your routine. I have %lld day so far."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "I need about two weeks of your workouts to learn your routine. I have %lld days so far."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "I plan your workouts around your week." : {},
+    "I stop planning around that time and find you another." : {},
+    "I suggest the nearest free time. Nothing moves until you say yes. No AI." : {},
+    "I won’t use it until you restore it in What I remember." : {},
+    "I write nothing new until you turn it back on." : {},
+    "I’ll plan around it again, as before you stopped it." : {},
+    "I’m going out today" : {},
+    "I’m going out tomorrow" : {},
+    "I’m home" : {},
+    "I’m home that day" : {},
+    "I’m home today" : {},
+    "I’m home tomorrow" : {},
+    "I’m not remembering this." : {},
+    "If you plan in Google. Read only: when and where, never titles." : {},
+    "Import a profile…" : {},
+    "In %@: %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In %1$@: %2$@."
+          }
+        }
+      }
+    },
+    "In %@: %lld workouts %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In %1$@: %2$lld workouts %3$@."
+          }
+        }
+      }
+    },
+    "In %@: 1 workout %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In %1$@: 1 workout %2$@."
+          }
+        }
+      }
+    },
+    "In 10 minutes" : {},
+    "In the last 4 weeks: %@." : {},
+    "Indoors" : {},
+    "Is this right?" : {},
+    "It counts when" : {},
+    "It counts when: %@" : {},
+    "It looks dry from %@. Want to move it?" : {},
+    "It works out your plan." : {},
+    "It’s on your plan, but it isn’t fully saved yet. I’ll try again." : {},
+    "its page" : {},
+    "Keep" : {},
+    "Keep it" : {},
+    "Keep reminding me until I’ve trained" : {},
+    "Keep this one" : {},
+    "Kept easy, because %@." : {},
+    "Kept short so this week stays close to your normal." : {},
+    "Last time today" : {},
+    "Later today" : {},
+    "Later, in Settings" : {},
+    "Later: %@" : {},
+    "Latest start" : {},
+    "Leave out" : {},
+    "Leave out %@" : {},
+    "Leaves the workout where it is" : {},
+    "Leaves the workout where it is, and doesn’t ask again" : {},
+    "Legs" : {},
+    "Length" : {},
+    "Let’s grow." : {},
+    "lift" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Location" : {},
+    "Location is off for Evergreen, so home can’t be set." : {},
+    "Location is off for Evergreen, so home isn’t set. You can set it later in Settings › My rules." : {},
+    "Long run" : {},
+    "Longest %lld min" : {},
+    "Look for a daily trainer with the fit and cushioning you already like; a running shop can check the wear on your old pair." : {},
+    "Looking for good replacements…" : {},
+    "lower-body" : {},
+    "lowered slower" : {},
+    "Made it fit" : {},
+    "Made on this phone. Nothing leaves it." : {},
+    "Makes %@ a day at home again" : {},
+    "Marks today done. You can undo it." : {},
+    "Meeting on your run? I suggest another time." : {},
+    "Memory" : {},
+    "Model" : {},
+    "morning" : {},
+    "mornings" : {},
+    "Mornings too, from 06:00" : {},
+    "Most at %@" : {},
+    "Move" : {},
+    "Move %@’s %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Move %1$@’s %2$@"
+          }
+        }
+      }
+    },
+    "Move home to where I am now" : {},
+    "Move it to %@, %lld minutes?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Move it to %1$@, %2$lld minutes?"
+          }
+        }
+      }
+    },
+    "Move it to %@?" : {},
+    "Move Sunday’s run to the afternoon…" : {},
+    "Move to %@" : {},
+    "Move to %@, or go indoors?" : {},
+    "Move to %@?" : {},
+    "Move to 7 PM" : {},
+    "Move to a dry hour, go indoors, or keep your time." : {},
+    "Move to later today?" : {},
+    "Move today’s workout later, or skip today. A skip can be taken back." : {},
+    "Moved" : {},
+    "Moved to %@" : {},
+    "Moved to %@: the earlier time passed without a start." : {},
+    "Moved to after something on your calendar." : {},
+    "Movement %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Movement %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Movements" : {},
+    "Movements picked by AI" : {},
+    "Movements to avoid" : {},
+    "Moves it to the dry time" : {},
+    "Moves it to the free time" : {},
+    "My rules" : {},
+    "Never plan on" : {},
+    "New length" : {},
+    "Next" : {},
+    "Next movement" : {},
+    "Next time" : {},
+    "Next time has one set fewer." : {},
+    "Next: %@ %@ at %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Next: %1$@ %2$@ at %3$@."
+          }
+        }
+      }
+    },
+    "Next: %@, set %lld of %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Next: %1$@, set %2$lld of %3$lld."
+          }
+        }
+      }
+    },
+    "No" : {},
+    "No dry gap that day, so it’s your call." : {},
+    "No dry gap that day. Keep it?" : {},
+    "No elliptical or stair-climber workouts in the last %lld weeks." : {},
+    "No free half hour in your hours" : {},
+    "No gym equipment needed. Floor and wall are always there." : {},
+    "No more 6 AM runs" : {},
+    "No rush. Your workout waits for %@, or start now if you have the time." : {},
+    "No time near it is free. Keep it?" : {},
+    "No workout" : {},
+    "No workout tomorrow. If you’ll be home after all, tap “I’m home tomorrow”." : {},
+    "No, that’s not right: %@" : {},
+    "None" : {},
+    "None is fine." : {},
+    "noon" : {},
+    "Not a good time? Tap “Not now”." : {},
+    "Not added yet: %@. Add them again to try once more." : {},
+    "Not done" : {},
+    "Not now" : {},
+    "Not now, all %lld" : {},
+    "Not now: Google Calendar" : {},
+    "Not on your calendar until you confirm. Drag the dashed block to change its time." : {},
+    "Not on your calendar yet. Drag up or down to change its time" : {},
+    "Not picked yet: only at %@" : {},
+    "Not started yet. Move today’s workout to %@, or start now if you have the time." : {},
+    "Not today" : {},
+    "Not tried yet" : {},
+    "Not true for me" : {},
+    "Not true for me: %@" : {},
+    "Not yet" : {},
+    "Noted" : {},
+    "Nothing changes" : {},
+    "Nothing has been sent yet." : {},
+    "Nothing here. I learn this from your workouts." : {},
+    "Nothing here. I need a few nights of sleep and resting heart rate." : {},
+    "Nothing is forgotten yet. Choose, and I’ll ask once more before deleting anything." : {},
+    "Nothing new to suggest this week." : {},
+    "Nothing on your calendar after it that day." : {},
+    "Nothing on your calendar before it that day." : {},
+    "Nothing planned yet." : {},
+    "Nothing planned yet. Start with the suggestion above." : {},
+    "Nothing read yet" : {},
+    "Nothing yet. I learn your routine from your workouts." : {},
+    "Notifications" : {},
+    "Now: %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Now: %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "of %lld other kinds" : {},
+    "of another kind" : {},
+    "Off" : {},
+    "Off the road while your shoes are worn out." : {},
+    "OK" : {},
+    "On your calendar" : {},
+    "On: one session on every day at home. Off: the days you usually train." : {},
+    "one 2-litre bottle" : {},
+    "One AI call a day." : {},
+    "One AI call when the day, what I remember or your calendar changes." : {},
+    "One day" : {},
+    "One litre less: %@." : {},
+    "One session is kept easy so you can recover." : {},
+    "One you can’t do yet never comes; an easier one takes its place." : {},
+    "Only a short table of facts goes to the AI, never raw readings." : {},
+    "Only at %@" : {},
+    "Only the time you pick reminds, or the first one until you pick. Nothing moves by itself. No AI." : {},
+    "Open %@ in Maps" : {},
+    "Open Evergreen to see which days are at home and what each one holds." : {},
+    "Open in Maps" : {},
+    "Open iOS Settings for %@" : {},
+    "Open Settings" : {},
+    "Open the page" : {},
+    "Open the page: %@" : {},
+    "Opening the app this far away makes today a day out. Home stays on this phone." : {},
+    "Opens %@ in Safari inside the app" : {},
+    "Opens today’s workout" : {},
+    "Opens What I remember" : {},
+    "Optional." : {},
+    "Out" : {},
+    "Page %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Page %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Paste" : {},
+    "Paste your key first." : {},
+    "Pick another time" : {},
+    "Pick movements to leave out" : {},
+    "Picks another time" : {},
+    "Picks the one time this day reminds you at. Nothing moves by itself." : {},
+    "Picture of %@: the start position, then the end position, with the working muscles in green" : {},
+    "Pine buddy" : {},
+    "Plan" : {},
+    "Plan between" : {},
+    "Plan by my rules" : {},
+    "Plan my week" : {},
+    "Planned by Evergreen." : {},
+    "Planning your week…" : {},
+    "Plans around it again" : {},
+    "Press and hold to stop using this" : {},
+    "Proposed: %@, %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Proposed: %1$@, %2$@ %3$@"
+          }
+        }
+      }
+    },
+    "Pulling" : {},
+    "Pushing" : {},
+    "Put it back" : {},
+    "Put right what’s marked first" : {},
+    "Puts the workout on your plan and calendar again" : {},
+    "Puts this away" : {},
+    "Puts this on your plan and calendar" : {},
+    "Race day. Rest and fuel." : {},
+    "Rain all afternoon: a few minutes of moving instead of a walk." : {},
+    "Rain at %@ on %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rain at %1$@ on %2$@."
+          }
+        }
+      }
+    },
+    "Rain at %@ today." : {},
+    "Rain at %@ tomorrow." : {},
+    "Rain check" : {},
+    "Rain on %@’s %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rain on %1$@’s %2$@"
+          }
+        }
+      }
+    },
+    "Rain on the way?\nI ask you first." : {},
+    "Rain on today’s %@" : {},
+    "Rain on tomorrow’s %@" : {},
+    "Rain this afternoon" : {},
+    "Rain this afternoon. Short breaks through the day?" : {},
+    "Rain: short breaks at %@" : {},
+    "Rain: short breaks offered at %@, on Today" : {},
+    "Read on this phone, for busy times and days out." : {},
+    "Read only: when and where your events are, never their titles." : {},
+    "Reading the list…" : {},
+    "Reading the movements…" : {},
+    "Reading your last few weeks…" : {},
+    "Recent weeks" : {},
+    "Remember again" : {},
+    "Remember again: everything is forgotten and stays off" : {},
+    "Remembered since %@." : {},
+    "Remind me" : {},
+    "Remove key" : {},
+    "Reps done: %lld" : {},
+    "rest" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Rest" : {},
+    "rest day" : {},
+    "Rest day" : {},
+    "Rest left" : {},
+    "Resting heart rate" : {},
+    "Resting heart rate, usually %lld" : {},
+    "Restore" : {},
+    "Restore %@" : {},
+    "ride" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Ride" : {},
+    "rides" : {},
+    "Rounded to about a kilometre, it goes to Open-Meteo for the forecast and, when rain is due on an outdoor workout, to Apple Maps to find gyms nearby. Home and how far you are from it stay on this phone. It never goes to the AI." : {},
+    "row" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "run" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Run" : {},
+    "Run at 6 PM." : {},
+    "Run, 2 PM" : {},
+    "Run, 6 AM" : {},
+    "Run, 7 AM" : {},
+    "Run, 12 PM" : {},
+    "running" : {},
+    "running shoes" : {},
+    "runs" : {},
+    "Save" : {},
+    "Saved your workout" : {},
+    "Saved, key ending %@" : {},
+    "Saves your rules and plans the week again" : {},
+    "Saving…" : {},
+    "Say no to any of them and I plan with the rest." : {},
+    "Search or type a model" : {},
+    "Seconds held: %lld" : {},
+    "See exactly what is sent" : {},
+    "See my week" : {},
+    "See this week" : {},
+    "Seen in %lld of the last %lld weeks." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Seen in %1$lld of the last %2$lld weeks."
+          }
+        }
+      }
+    },
+    "Send" : {},
+    "Sent to %@ with your key when planning. Averages and counts, never a single reading, and never what your calendar events are called." : {},
+    "Service" : {},
+    "Session length" : {},
+    "Sessions are a little shorter, to stay close to your normal." : {},
+    "Set %lld of %lld, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Set %1$lld of %2$lld, %3$@"
+          }
+        }
+      }
+    },
+    "Set my current location as home" : {},
+    "Set up my plan" : {},
+    "Settings" : {},
+    "Shoe mileage check" : {},
+    "Shoe name (optional)" : {},
+    "Short break" : {},
+    "Short breaks through the day" : {},
+    "Short breaks today" : {},
+    "Short pieces" : {},
+    "Shorter, because your race is in %@ days." : {},
+    "Shortest %lld min" : {},
+    "Show all the steps" : {},
+    "Shows gyms nearby" : {},
+    "Shows the sets and reps" : {},
+    "Shows what this day holds" : {},
+    "six 2-litre bottles" : {},
+    "Skip" : {},
+    "Skip rest" : {},
+    "Skip today" : {},
+    "Skip today: I’m out" : {},
+    "Skip today: not feeling well" : {},
+    "Skipped" : {},
+    "Skipped today. The next day at home picks it up." : {},
+    "Sleep" : {},
+    "Sleep a night" : {},
+    "Sleep a night, usually %@ h" : {},
+    "Slower this time: lower in %lld seconds instead of %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Slower this time: lower in %1$lld seconds instead of %2$lld."
+          }
+        }
+      }
+    },
+    "So I only plan what you can do. You can change it all later." : {},
+    "Sofa" : {},
+    "Something went wrong with that request. Try saying it another way." : {},
+    "Somewhere else" : {},
+    "Soreness" : {},
+    "Start" : {},
+    "Start now" : {},
+    "Start the %@ break" : {},
+    "Start today’s workout" : {},
+    "Started on" : {},
+    "Starts the count again from today" : {},
+    "Starts the new pair at zero" : {},
+    "Steady" : {},
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Still %@ this week. You’re on track." : {},
+    "Still planning…" : {},
+    "Still using %@ (%@) until you check and save." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Still using %1$@ (%2$@) until you check and save."
+          }
+        }
+      }
+    },
+    "Stop" : {},
+    "Stop planning around %@?" : {},
+    "Stop using this" : {},
+    "Stop using this: %@" : {},
+    "Stopped" : {},
+    "Stops using this and plans your week again" : {},
+    "Strength" : {},
+    "strength session" : {},
+    "strength sessions" : {},
+    "strength training" : {},
+    "stretch" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Stretch" : {},
+    "Sturdy chair" : {},
+    "Sturdy table" : {},
+    "Suggested: %@" : {},
+    "Swap" : {},
+    "Swap for" : {},
+    "Swapped to %@. %@ is left out from now on; you can bring it back in My rules." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Swapped to %1$@. %2$@ is left out from now on; you can bring it back in My rules."
+          }
+        }
+      }
+    },
+    "Swapped to %@. %@ is marked “can’t do yet”; you can change that in My rules." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Swapped to %1$@. %2$@ is marked “can’t do yet”; you can change that in My rules."
+          }
+        }
+      }
+    },
+    "swim" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Swim" : {},
+    "swimming" : {},
+    "swims" : {},
+    "Take back the skip" : {},
+    "Take turns, about 30 seconds each, until the clock runs out." : {},
+    "Takes back the skip on this day" : {},
+    "Takes it off your plan" : {},
+    "Takes the key off this phone" : {},
+    "Tap a day to add a workout, again to change it" : {},
+    "Tap a day to stop planning around it." : {},
+    "Tap an answer" : {},
+    "Team sync" : {},
+    "Team sync at 6 PM, on top of your run." : {},
+    "Team sync at 6 PM. Run moved to 7 PM." : {},
+    "that" : {},
+    "That didn’t save. Try again." : {},
+    "That didn’t work just now." : {},
+    "That didn’t work just now. Open What I remember to see how it stands, and try again there." : {},
+    "That file couldn’t be read as a profile, so nothing was changed." : {},
+    "That isn’t a model’s name. Choose one from the list." : {},
+    "That key has hit its limit, or its credit has run out. Check it at %@, then try again." : {},
+    "That key has hit its limit, or its credit has run out. Check it in Google AI Studio, then try again." : {},
+    "That key needs billing turned on in Google AI Studio." : {},
+    "That profile has a value I can’t use, so nothing was changed." : {},
+    "That time has passed, so nothing was added. Pick a later one." : {},
+    "That time was just taken, so nothing was added. Here’s another look." : {},
+    "That’s a lot. Rest today. If it’s sharp, or still there in a couple of days, ask a doctor or physio." : {},
+    "That’s as much as a backpack holds." : {},
+    "That’s my first rain check. I only look at the hours of your outdoor workouts." : {},
+    "That’s my first shoe check. The distance comes from your runs in Apple Health." : {},
+    "That’s not something I do. I plan your training, keep it on your calendar and remember your routine." : {},
+    "That’s the first workout I’ve moved for you. Undo puts it back." : {},
+    "That's the nearest free time, so it stays close to when you planned it." : {},
+    "That’s the week. Nice work." : {},
+    "That’s the workout." : {},
+    "That’s too long for me to read. Keep it under %@ characters." : {},
+    "The address has to start with https:// and name a server." : {},
+    "The day is left out of everything I work out from then on. This can’t be undone." : {},
+    "The days and times you usually train" : {},
+    "The full list shows once your key is in. You can also type a model’s name above." : {},
+    "The key stays on this phone and is sent only to the AI service you choose." : {},
+    "the last %lld weeks" : {},
+    "the last week" : {},
+    "The longest session is %lld minutes at most." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The longest session is %lld minute at most."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The longest session is %lld minutes at most."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "The longest session is shorter than the shortest one. Make it at least as long." : {},
+    "The meeting is from %@ to %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The meeting is from %1$@ to %2$@."
+          }
+        }
+      }
+    },
+    "The middle" : {},
+    "The preview changed just now, so nothing was added. Look at this one first." : {},
+    "The shortest session is %lld minutes at least." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The shortest session is %lld minute at least."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The shortest session is %lld minutes at least."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "The week couldn’t be worked out just now." : {},
+    "Then I’ll plan from the days you already train. You can set your own rules later in Settings › My rules." : {},
+    "There is nothing for me at that address, or no model “%@” there. Check both." : {},
+    "There’s no easier or harder one next to this movement with what you have." : {},
+    "There’s no home workout on the plan today: it’s a rest day, a day out, or there was no free half hour. You can still train." : {},
+    "There’s nothing easier for this one. Do what you can; the next session goes lighter." : {},
+    "Thick book" : {},
+    "This movement couldn’t be read, so it’s left out today." : {},
+    "This one comes from a general rule, not from anything I’ve learned about you yet." : {},
+    "This one is new. Try one rep first: can you do it?" : {},
+    "This week" : {},
+    "This week at home: %lld planned, %lld done. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This week at home: %1$lld planned, %2$lld done. %3$@"
+          }
+        }
+      }
+    },
+    "This week: %lld planned, %lld done. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This week: %1$lld planned, %2$lld done. %3$@"
+          }
+        }
+      }
+    },
+    "This week: %lld planned, %lld done. %@ ahead." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This week: %1$lld planned, %2$lld done. %3$@ ahead."
+          }
+        }
+      }
+    },
+    "This week’s training is %lld%% above your usual." : {},
+    "This week’s training is %lld%% below your usual." : {},
+    "This week’s training is about your usual." : {},
+    "three 2-litre bottles" : {},
+    "Time for new running shoes" : {},
+    "Time for new running shoes?" : {},
+    "Time for your workout" : {},
+    "Time left" : {},
+    "To find your free time and keep clear of meetings." : {},
+    "To plan, a short summary goes to the AI you connect. Settings › What I use says what leaves this phone." : {},
+    "To remind you, and to ask when a meeting lands on a workout." : {},
+    "today" : {},
+    "Today" : {},
+    "Today at home: %@, about %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Today at home: %1$@, about %2$lld minutes."
+          }
+        }
+      }
+    },
+    "Today is a day out, so there’s no workout and no reminder." : {},
+    "Today’s home workout is done another way." : {},
+    "Today’s home workout is done." : {},
+    "Today’s home workout is done. The week shows what the next one holds." : {},
+    "Today’s workout couldn’t be worked out just now." : {},
+    "tomorrow" : {},
+    "Tomorrow at home" : {},
+    "Tomorrow at home: pick a time" : {},
+    "Tomorrow you’re out" : {},
+    "tonight" : {},
+    "Too easy" : {},
+    "Too hard" : {},
+    "Train anyway" : {},
+    "Train that day after all" : {},
+    "Train today after all" : {},
+    "Training against your usual" : {},
+    "training at home" : {},
+    "Training load" : {},
+    "Training, about your usual" : {},
+    "Try again" : {},
+    "Turn on" : {},
+    "Turn on Calendar" : {},
+    "two 2-litre bottles" : {},
+    "Two litres more: %@." : {},
+    "Two more weeks and I’ll know your routine." : {},
+    "Undo" : {},
+    "Until then, a gentle week to start." : {},
+    "up from your usual %@" : {},
+    "upper-body" : {},
+    "Use “%@”" : {},
+    "Use %@ again?" : {},
+    "Use again" : {},
+    "use the elliptical" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Use where I am now as home" : {},
+    "Uses it again" : {},
+    "Uses the usual rules, which you can change in Settings" : {},
+    "Version %@" : {},
+    "walk" : {
+      "comment" : "What the person does, after “You usually”"
+    },
+    "Walk" : {},
+    "walking" : {},
+    "walks" : {},
+    "Watch for" : {},
+    "Watch for: %@" : {},
+    "Weekly suggestions" : {},
+    "Weekly suggestions are off. Plan my week once" : {},
+    "What do you have?" : {},
+    "What do you remember about me…" : {},
+    "What I know about your routine, and how to make me forget" : {},
+    "What I noticed" : {},
+    "What I remember" : {},
+    "What I use" : {},
+    "What I worked out from %@ is deleted, and that day alone. It is left out from now on." : {},
+    "What leaves this phone" : {},
+    "What may I use to plan your week?" : {},
+    "What this day holds isn’t worked out yet. It’s worked out from what you do on the days before it." : {},
+    "What will show up here" : {},
+    "What you’ve done is kept for today" : {},
+    "When did you start using your current running shoes?" : {},
+    "When you trained." : {},
+    "Where" : {},
+    "Where do you train?" : {},
+    "Where is home?" : {},
+    "Where you should feel it" : {},
+    "Which days should stay free?" : {},
+    "Why" : {},
+    "Why this" : {},
+    "With a home set, an event’s typed place goes to Apple’s geocoder to check whether it’s home, and each place found is kept on this phone. Event titles and places never go to the AI." : {},
+    "With a key" : {},
+    "Work it out now" : {},
+    "Worked out on this phone from Apple Health. You can stop or forget any line." : {},
+    "Working it out…" : {},
+    "Working on it…" : {},
+    "Working out the week…" : {},
+    "workout" : {},
+    "Workout" : {},
+    "Workouts by type" : {},
+    "Workouts per week" : {},
+    "Yes" : {},
+    "Yes, I can" : {},
+    "Yes, that’s right: %@" : {},
+    "Yoga" : {},
+    "yoga session" : {},
+    "You already have a %@ on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You already have a %1$@ on %2$@"
+          }
+        }
+      }
+    },
+    "You already have an %@ on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You already have an %1$@ on %2$@"
+          }
+        }
+      }
+    },
+    "You changed it in your calendar." : {},
+    "You do about %@ workouts a week" : {},
+    "You do about %@ workouts a week." : {},
+    "You do about 1 workout a week" : {},
+    "You do less than one workout a week." : {},
+    "You haven’t trained this week yet." : {},
+    "You marked today as trained from a reminder. Finishing saves this session instead, once." : {},
+    "You picked this time." : {},
+    "You sleep about %@ hours a night" : {},
+    "You took %@’s %@ off your calendar, so it’s off your plan too." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You took %1$@’s %2$@ off your calendar, so it’s off your plan too."
+          }
+        }
+      }
+    },
+    "You train at home, without gym equipment." : {},
+    "You usually %@ %@ %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You usually %1$@ %2$@ %3$@."
+          }
+        }
+      }
+    },
+    "You usually %@ %@ around %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You usually %1$@ %2$@ around %3$@."
+          }
+        }
+      }
+    },
+    "You usually %@ %lld %@ a week." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You usually %1$@ %2$lld %3$@ a week."
+          }
+        }
+      }
+    },
+    "You usually %@ at %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You usually %1$@ at %2$@."
+          }
+        }
+      }
+    },
+    "You usually %@ every %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You usually %1$@ every %2$@."
+          }
+        }
+      }
+    },
+    "You’re offline. The week is worked out on this phone from what it already knows, and checked again when you’re back online." : {},
+    "You’re offline. Today’s workout works on this phone, and everything you do is kept." : {},
+    "You’ve done %lld workouts in %@." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You’ve done %1$lld workout in %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You’ve done %1$lld workouts in %2$@."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "You’ve done 1 workout in %@." : {},
+    "You’ve slept about %@ hours a night this week." : {},
+    "your %@" : {},
+    "Your %@ have %@ km on them." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your %1$@ have %2$@ km on them."
+          }
+        }
+      }
+    },
+    "Your %@ is at %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your %1$@ is at %2$@."
+          }
+        }
+      }
+    },
+    "Your AI key has hit its limit for now. Try again in a little while." : {},
+    "Your AI key has hit its limit. This week is from my own rules for now." : {},
+    "Your AI key was refused. Check it in Settings." : {},
+    "your AI service" : {},
+    "Your AI service doesn’t have the model you chose. Choose another in Settings." : {},
+    "Your body" : {},
+    "Your calendar" : {},
+    "Your calendar and what I remember are still here." : {},
+    "Your calendar is busy then, so it is %lld minutes to fit." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your calendar is busy then, so it is %lld minute to fit."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your calendar is busy then, so it is %lld minutes to fit."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Your calendar just changed, so I moved nothing. Here’s another look." : {},
+    "Your data" : {},
+    "Your day looks full, so this one may not fit." : {},
+    "Your Google sign-in ended. Connect again to keep workouts clear of your events." : {},
+    "Your iPhone’s calendar is empty. Plan in Google? Add it in Settings › Apps › Calendar › Calendar Accounts." : {},
+    "Your iPhone’s calendar is empty. Plan in Google? I only read when and where, never titles." : {},
+    "Your last %@ full weeks: %@ workouts." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your last %1$@ full weeks: %2$@ workouts."
+          }
+        }
+      }
+    },
+    "Your last %lld days: %@." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your last %1$lld day: %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your last %1$lld days: %2$@."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Your last %lld weeks: %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your last %1$lld weeks: %2$@."
+          }
+        }
+      }
+    },
+    "Your last 4 weeks: %lld days with a workout." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your last 4 weeks: %lld day with a workout."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your last 4 weeks: %lld days with a workout."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Your last 4 weeks: each dot is a day you worked out, and your usual days are green." : {},
+    "Your long run of the week." : {},
+    "Your memory" : {},
+    "Your plan is here, but I couldn’t write it to your calendar. I’ll try again with the next change." : {},
+    "Your plan or calendar changed since I asked, so I left your %@ as it is." : {},
+    "Your plan or calendar changed since I asked, so I moved nothing." : {},
+    "your resting heart rate" : {},
+    "Your resting heart rate is %lld bpm this week." : {},
+    "Your resting heart rate is about %@" : {},
+    "your resting heart rate is up %@" : {},
+    "Your routine" : {},
+    "Your running shoes" : {},
+    "Your running shoes (%@)" : {},
+    "Your running shoes have gone a long way." : {},
+    "Your school or company doesn’t let other apps read this calendar. Another Google account can work." : {},
+    "your sleep" : {},
+    "your sleep is down %@ minutes a night" : {},
+    "your training load" : {},
+    "Your usual %@ %@ %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your usual %1$@ %2$@ %3$@."
+          }
+        }
+      }
+    },
+    "Your usual %@ %@, %lld minutes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your usual %1$@ %2$@, %3$lld minutes."
+          }
+        }
+      }
+    },
+    "Your usual %@ %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your usual %1$@ %2$@."
+          }
+        }
+      }
+    },
+    "Your week ahead" : {},
+    "Your week is open." : {},
+    "Your week, %@ to %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your week, %1$@ to %2$@"
+          }
+        }
+      }
+    },
+    "Your workouts" : {},
+    "your workouts per week" : {},
+    "Your workouts, heart rate and sleep tell me how hard to go." : {},
+    "Your workouts, heart rate and sleep." : {}
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,6 @@
+// Base configuration of the Evergreen app target (Debug and Release).
+
+// Google Calendar: this app's iOS client id from Google (README.md, "Google Calendar"). Without one the app doesn't offer it.
+// Put yours in Local.xcconfig, which stays out of the repository: GOOGLE_CLIENT_ID = 123-abc.apps.googleusercontent.com
+GOOGLE_CLIENT_ID =
+#include? "Local.xcconfig"

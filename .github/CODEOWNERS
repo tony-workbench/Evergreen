@@ -1,0 +1,25 @@
+* @tony-workbench
+
+# These paths also need a security review (CONTRIBUTING.md, "Security review").
+# Keys and secrets
+/app/Evergreen/Agent/LLM/AIKey.swift @tony-workbench
+/app/Evergreen/Memory/IdSecret.swift @tony-workbench
+/app/Evergreen/App/FreshInstall.swift @tony-workbench
+/app/scripts/ @tony-workbench
+# Sign-in and the calendar
+/app/Evergreen/CalendarSync/ @tony-workbench
+# What is sent to an AI service
+/app/Evergreen/Agent/LLM/ @tony-workbench
+/app/Evergreen/Agent/QuotedData.swift @tony-workbench
+# What is kept on the phone, and forgetting it
+/app/Evergreen/Model/Storage/ @tony-workbench
+/app/Evergreen/Model/ForgetEverything.swift @tony-workbench
+/memory-agent/src/store/ @tony-workbench
+# Permissions and the privacy manifest
+/app/Info.plist @tony-workbench
+/app/Evergreen.entitlements @tony-workbench
+/app/Evergreen/Resources/PrivacyInfo.xcprivacy @tony-workbench
+# What runs on every push and commit
+/.github/ @tony-workbench
+/.githooks/ @tony-workbench
+/verify.sh @tony-workbench

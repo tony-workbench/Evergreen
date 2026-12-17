@@ -1,0 +1,10 @@
+{
+  "kind": "add",
+  "activity": "run",
+  "minutes": 30,
+  "day": "2026-11-11",
+  "dayTo": "2026-11-15",
+  "notDays": [
+    "2026-11-13"
+  ]
+}

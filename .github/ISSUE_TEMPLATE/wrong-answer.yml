@@ -1,0 +1,42 @@
+name: Wrong AI answer
+description: A suggestion, a reading of your sentence, or a memory that is wrong
+labels: [bug]
+body:
+  - type: input
+    id: said
+    attributes:
+      label: What you typed, or which suggestion or memory it was
+      description: Leave out names, places and anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the app answered or did
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have answered or done
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options: [Every time I tried, Sometimes, Once]
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: AI service and model
+      placeholder: Gemini, gemini-4-hydrogen
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version and build
+      description: At the foot of Settings.

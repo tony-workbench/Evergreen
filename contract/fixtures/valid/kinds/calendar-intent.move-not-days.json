@@ -1,0 +1,8 @@
+{
+  "kind": "move",
+  "targetWorkoutId": "w-1",
+  "notDays": [
+    "2026-11-13",
+    "2026-11-14"
+  ]
+}

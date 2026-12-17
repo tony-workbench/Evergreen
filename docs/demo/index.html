@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Try Evergreen in the browser: a meeting lands on your run, and it finds the free time to move it to." />
+    <title>Evergreen: workouts that fit your real week</title>
+    <link rel="icon" href="icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="brand"><span id="mark"></span>Evergreen</p>
+        <h1 id="title" tabindex="-1">Your day changes. Your run still fits.</h1>
+        <div id="beside"></div>
+      </header>
+      <div id="phone"><div id="screen"></div></div>
+      <nav id="steps" aria-label="What to try"></nav>
+    </main>
+    <noscript><p>This page runs the app’s own planning code, so it needs JavaScript.</p></noscript>
+  </body>
+</html>
