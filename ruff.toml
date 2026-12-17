@@ -1,0 +1,5 @@
+# The film tools are short one-off scripts, so only rules that find mistakes are on.
+target-version = "py310"
+
+[lint]
+select = ["B", "E9", "F"]
